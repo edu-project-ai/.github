@@ -1,0 +1,39 @@
+name: Feature
+description: New capability for a Roadly service
+labels: ["feature"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What a user or developer can do after this ships
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & affected services
+      description: Which repos change and roughly how
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation notes / entry-point paths
+      description: Agent fills — known entry points, contracts to respect
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification / demo steps
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options: ["P0", "P1", "P2", "P3"]
+  - type: input
+    id: provenance
+    attributes:
+      label: Provenance
+      description: Legacy ID / source doc, if migrated
